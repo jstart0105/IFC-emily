@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genetipet - Redefinir Senha</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;500;700&family=Lilita+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body class="body-paginas-cadastrais">
+    <nav class="nav-paginas-cadastrais">
+        <div class="nav-wrapper">
+            <a href="index.html" class="left">
+                <div class="logo-paginas-cadastrais">
+                    <img src="img/logo.png" alt="Logo Genetipet" style="height: 40px;">
+                </div>
+            </a>
+            <ul class="right">
+                <li>
+                    <a href="sobre-nos.html" class="sobre-navbar">
+                        SOBRE <i class="material-icons right" style="font-size: 2rem; margin-left: 10px;">account_circle</i>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container-paginas-cadastrais">
+        <div class="card-paginas-cadastrais">
+            <div class="titulo-paginas-cadastrais">
+                <h4>REDEFINIR SENHA</h4>
+            </div>
+            <form>
+                <div class="caixa-input">
+                    <div class="input">
+                        <input id="usuario" type="text" placeholder="............">
+                        <i class="material-icons action-icon" id="limparCampoUsuario">cancel</i> </div>
+                    <span class="label-input">Nome de usuário</span>
+                </div>
+                <div class="caixa-input">
+                    <div class="input">
+                        <input id="senha" type="password" placeholder="......">
+                        <i class="material-icons action-icon" id="verSenha">visibility_off</i>
+                    </div>
+                    <span class="label-input">Nova senha com no mínimo 6 caracteres</span>
+                </div>
+                <div class="caixa-input">
+                    <div class="input">
+                        <input id="confirmarSenha" type="password" placeholder="......">
+                        <i class="material-icons action-icon" id="verConfirmarSenha">visibility_off</i>
+                    </div>
+                    <span class="label-input">Confirme sua nova senha</span>
+                </div>
+                <button type="submit" class="botao-grande waves-effect waves-light">
+                    REDEFINIR
+                </button>
+            </form>
+        </div>
+    </div>
+    <div style="position: fixed; bottom: 20px; right: 20px;">
+        <i class="material-icons" style="font-size: 2.5rem; color: #333;">help_outline</i>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

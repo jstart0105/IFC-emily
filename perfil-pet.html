@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genetipet - Detalhes do Pet</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&family=Lilita+One&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <div class="cabecalho">
+        <a href="home.php" class="botao-voltar"><i class="material-icons">arrow_back</i> Voltar</a>
+        <div class="caixa-avatar-pet">
+            <img src="" alt="Foto do Pet" id="foto-pet" class="avatar-pet">
+        </div>
+    </div>
+    <div class="container" style="margin-top: 0px;">
+        <h1 class="titulo-pet" id="nome-pet"></h1>
+        <p class="subtitulo-pet" id="raca-pet"></p>
+
+        <div class="row">
+            <div class="col s12">
+                <ul class="tabs tabs-fixed-width z-depth-1" style="border-radius: 10px; margin-bottom: 20px;">
+                    <li class="tab col s3"><a class="active" href="#sobre">Sobre</a></li>
+                    <li class="tab col s3"><a href="#saude">Saúde</a></li>
+                    <li class="tab col s3"><a href="#familia">Família</a></li>
+                </ul>
+            </div>
+            <div id="sobre" class="col s12">
+                <div class="card-informacoes">
+                    <h5 class="card-titulo">História</h5>
+                    <p id="historia-pet" style="font-style: italic;"></p>  
+                    <h5 class="card-titulo" style="margin-top: 30px;">Dados Pessoais</h5>
+                    <div class="row">
+                        <div class="col s6 m4"><strong>Nascimento:</strong> <span id="nascimento"></span></div>
+                        <div class="col s6 m4"><strong>Pai:</strong> <span id="pai"></span> (<span id="raca-pai"></span>)</div>
+                        <div class="col s6 m4"><strong>Mãe:</strong> <span id="mae"></span> (<span id="raca-mae"></span>)</div>
+                    </div>
+                </div>
+            </div>
+            <div id="saude" class="col s12">
+                <div class="card-informacoes">
+                    <h5 class="card-titulo">Condição Médica</h5>
+                    <p><strong>Doenças:</strong> <span id="doencas" class="red-text"></span></p>
+                    <p><strong>Problemas:</strong> <span id="problemas"></span></p>
+                    
+                    <div id="lista-vacinas" style="margin-top: 20px;">
+                    </div>
+                </div>
+            </div>
+            <div id="familia" class="col s12">
+                <div class="card-informacoes">
+                    <h5 class="card-titulo">Árvore Genealógica</h5>
+                    <div class="caixa-arvore-genealogica">
+                        <div class="caixa-arvore">
+                            <div class="caixa-parentes" style="gap: 40px; margin-bottom: 20px;">
+                                <div style="text-align: center;">
+                                    <div style="display: flex; gap: 5px;">
+                                        <div class="blue lighten-5" id="arvore-avo-paterno"></div>
+                                        <div class="pink lighten-5" id="arvore-avo-paterna"></div>
+                                    </div>
+                                </div>
+                                <div style="text-align: center;">
+                                    <div style="display: flex; gap: 5px;">
+                                        <div class="blue lighten-5" id="arvore-avo-materno"></div>
+                                        <div class="pink lighten-5" id="arvore-avo-materna"></div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="conector"></div>
+                            <div class="caixa-parentes" style="margin-top: 10px;">
+                                <div class="blue lighten-5" id="pai-arvore" style="font-weight: bold;"></div>
+                                <div class="pink lighten-5" id="mae-arvore" style="font-weight: bold;"></div>
+                            </div>
+                            <div class="conector"></div>
+                            <div class="green lighten-4" id="eu-arvore" style="font-weight: bold; margin-top: 10px;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
